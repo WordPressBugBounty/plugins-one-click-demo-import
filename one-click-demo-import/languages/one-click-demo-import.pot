@@ -1,36 +1,41 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: One Click Demo Import 3.4.1\n"
+"Project-Id-Version: One Click Demo Import 3.4.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/one-click-demo-import\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-04-22T11:51:46+00:00\n"
+"POT-Creation-Date: 2026-12-14T10:08:40+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.8.1\n"
+"X-Generator: WP-CLI 3.0.0-alpha-e14916e\n"
 "X-Domain: one-click-demo-import\n"
 
 #. Plugin Name of the plugin
-#: inc/Helpers.php:781
+#: one-click-demo-import.php:4
+#: inc/Helpers.php:883
 #: inc/ViewHelpers.php:19
 msgid "One Click Demo Import"
 msgstr ""
 
 #. Plugin URI of the plugin
+#: one-click-demo-import.php:5
 msgid "https://wordpress.org/plugins/one-click-demo-import/"
 msgstr ""
 
 #. Description of the plugin
+#: one-click-demo-import.php:6
 msgid "Import your content, widgets and theme settings with one click. Theme authors! Enable simple demo import for your theme demo data."
 msgstr ""
 
 #. Author of the plugin
+#: one-click-demo-import.php:10
 msgid "OCDI"
 msgstr ""
 
 #. Author URI of the plugin
+#: one-click-demo-import.php:11
 msgid "https://ocdi.com"
 msgstr ""
 
@@ -148,6 +153,7 @@ msgstr ""
 
 #. translators: %s - The actual error message.
 #: inc/CreateDemoContent/DemoContentCreator.php:214
+#, php-format
 msgid "An error occured while importing this page: %s"
 msgstr ""
 
@@ -181,6 +187,7 @@ msgstr ""
 
 #: inc/CustomizerImporter.php:37
 #: inc/CustomizerImporter.php:45
+#: inc/CustomizerImporter.php:253
 msgid "Importing customizer settings"
 msgstr ""
 
@@ -189,16 +196,23 @@ msgid "Customizer settings import finished!"
 msgstr ""
 
 #. translators: %s - file path
-#: inc/CustomizerImporter.php:73
+#: inc/CustomizerImporter.php:75
+#, php-format
 msgid "Error: The customizer import file is missing! File path: %s"
 msgstr ""
 
-#: inc/CustomizerImporter.php:93
+#: inc/CustomizerImporter.php:97
 msgid "Error: The customizer import file is not in a correct format. Please make sure to use the correct customizer import file."
 msgstr ""
 
-#: inc/CustomizerImporter.php:99
+#: inc/CustomizerImporter.php:103
 msgid "Error: The customizer import file is not suitable for current theme. You can only import customizer settings for the same theme or a child theme."
+msgstr ""
+
+#. translators: %s - list of setting names
+#: inc/CustomizerImporter.php:249
+#, php-format
+msgid "These settings were not imported, because they are not allowed in a customizer import file: %s"
 msgstr ""
 
 #: inc/Downloader.php:58
@@ -207,101 +221,116 @@ msgstr ""
 
 #. translators: %1$s and %3$s - strong HTML tags, %2$s - file URL, %4$s - br HTML tag, %5$s - error code, %6$s - error message.
 #: inc/Downloader.php:76
+#, php-format
 msgid "An error occurred while fetching file from: %1$s%2$s%3$s!%4$sReason: %5$s - %6$s."
 msgstr ""
 
 #. translators: %1$s - br HTML tag, %2$s - file path
-#: inc/Helpers.php:222
-#: inc/Helpers.php:265
+#: inc/Helpers.php:227
+#: inc/Helpers.php:277
+#, php-format
 msgid "An error occurred while writing file to your server! Tried to write a file to: %1$s%2$s."
 msgstr ""
 
 #. translators: %1$s - br HTML tag, %2$s - file path
-#: inc/Helpers.php:299
+#: inc/Helpers.php:311
+#, php-format
 msgid "An error occurred while reading a file from your server! Tried reading file from path: %1$s%2$s."
 msgstr ""
 
+#: inc/Helpers.php:333
+msgid "The file was not written, because its path or file type is not allowed."
+msgstr ""
+
 #. translators: %1$s and %2$s - strong HTML tags, %3$s - HTML link to a doc page.
-#: inc/Helpers.php:322
+#: inc/Helpers.php:382
+#, php-format
 msgid "This WordPress page does not have %1$sdirect%2$s write file access. This plugin needs it in order to save the demo import xml file to the upload directory of your site. You can change this setting with these instructions: %3$s."
 msgstr ""
 
-#: inc/Helpers.php:339
+#: inc/Helpers.php:399
 msgid "An error occurred while retrieving reading/writing permissions to your server (could not retrieve WP filesystem credentials)!"
 msgstr ""
 
-#: inc/Helpers.php:347
+#: inc/Helpers.php:407
 msgid "Your WordPress login credentials don't allow to use WP_Filesystem!"
 msgstr ""
 
-#: inc/Helpers.php:387
+#: inc/Helpers.php:451
 msgid "One Click Demo Import - "
 msgstr ""
 
 #. translators: %1$s - opening div and paragraph HTML tags, %2$s - closing div and paragraph HTML tags.
-#: inc/Helpers.php:421
+#: inc/Helpers.php:485
+#, php-format
 msgid "%1$sYour user role isn't high enough. You don't have permission to import demo data.%2$s"
 msgstr ""
 
-#: inc/Helpers.php:465
+#: inc/Helpers.php:529
 msgid "No file provided."
 msgstr ""
 
 #. translators: %s - the error message.
-#: inc/Helpers.php:494
+#: inc/Helpers.php:558
+#, php-format
 msgid "Content file was not uploaded. Error: %s"
 msgstr ""
 
-#: inc/Helpers.php:498
-#: inc/Helpers.php:515
-#: inc/Helpers.php:532
-#: inc/Helpers.php:543
-#: inc/Helpers.php:563
-#: inc/Helpers.php:571
+#: inc/Helpers.php:562
+#: inc/Helpers.php:579
+#: inc/Helpers.php:596
+#: inc/Helpers.php:607
+#: inc/Helpers.php:627
+#: inc/Helpers.php:635
 msgid "Upload files"
 msgstr ""
 
 #. translators: %s - the error message.
-#: inc/Helpers.php:511
+#: inc/Helpers.php:575
+#, php-format
 msgid "Widget file was not uploaded. Error: %s"
 msgstr ""
 
 #. translators: %s - the error message.
-#: inc/Helpers.php:528
+#: inc/Helpers.php:592
+#, php-format
 msgid "Customizer file was not uploaded. Error: %s"
 msgstr ""
 
-#: inc/Helpers.php:541
+#: inc/Helpers.php:605
 msgid "Missing Redux option name! Please also enter the Redux option name!"
 msgstr ""
 
 #. translators: %s - the error message.
-#: inc/Helpers.php:559
+#: inc/Helpers.php:623
+#, php-format
 msgid "Redux file was not uploaded. Error: %s"
 msgstr ""
 
-#: inc/Helpers.php:569
+#: inc/Helpers.php:633
 msgid "The import files were successfully uploaded!"
 msgstr ""
 
 #. translators: %s - the max execution time.
-#: inc/Helpers.php:595
+#: inc/Helpers.php:659
+#, php-format
 msgid "Initial max execution time = %s"
 msgstr ""
 
 #. translators: %1$s - new line break, %2$s - the site URL, %3$s - the file path for content import, %4$s - the file path for widgets import, %5$s - the file path for widgets import, %6$s - the file path for redux import.
-#: inc/Helpers.php:599
+#: inc/Helpers.php:663
+#, php-format
 msgid "Files info:%1$sSite URL = %2$s%1$sData file = %3$s%1$sWidget file = %4$s%1$sCustomizer file = %5$s%1$sRedux files:%1$s%6$s"
 msgstr ""
 
-#: inc/Helpers.php:602
-#: inc/Helpers.php:603
-#: inc/Helpers.php:604
-#: inc/Helpers.php:605
+#: inc/Helpers.php:666
+#: inc/Helpers.php:667
+#: inc/Helpers.php:668
+#: inc/Helpers.php:669
 msgid "not defined!"
 msgstr ""
 
-#: inc/Helpers.php:782
+#: inc/Helpers.php:884
 #: views/plugin-page.php:290
 msgid "Import Demo Data"
 msgstr ""
@@ -398,6 +427,7 @@ msgstr ""
 
 #. translators: %s - the name of the selected import.
 #: inc/OneClickDemoImport.php:345
+#, php-format
 msgid "The import files for: %s were successfully downloaded!"
 msgstr ""
 
@@ -425,14 +455,15 @@ msgstr ""
 
 #. translators: %s - link to the log file.
 #: inc/OneClickDemoImport.php:489
+#, php-format
 msgid "<p><a href=\"%s\" target=\"_blank\">View error log</a> for more information.</p>"
 msgstr ""
 
-#: inc/OneClickDemoImport.php:919
+#: inc/OneClickDemoImport.php:923
 msgid "Theme Settings"
 msgstr ""
 
-#: inc/OneClickDemoImport.php:925
+#: inc/OneClickDemoImport.php:929
 msgid "Visit Site"
 msgstr ""
 
@@ -524,11 +555,13 @@ msgstr ""
 
 #. translators: %s - the name of the Redux option.
 #: inc/ReduxImporter.php:56
+#, php-format
 msgid "Redux settings import for: %s finished successfully!"
 msgstr ""
 
 #. translators: %s - the name of the Redux option.
 #: inc/ReduxImporter.php:62
+#, php-format
 msgid "The Redux option name: %s, was not found in this WP site, so it was not imported!"
 msgstr ""
 
@@ -562,23 +595,23 @@ msgstr ""
 msgid "Site does not support widget"
 msgstr ""
 
-#: inc/WidgetImporter.php:231
+#: inc/WidgetImporter.php:236
 msgid "Widget already exists"
 msgstr ""
 
-#: inc/WidgetImporter.php:296
+#: inc/WidgetImporter.php:301
 msgid "Imported"
 msgstr ""
 
-#: inc/WidgetImporter.php:300
+#: inc/WidgetImporter.php:305
 msgid "Imported to Inactive"
 msgstr ""
 
-#: inc/WidgetImporter.php:306
+#: inc/WidgetImporter.php:311
 msgid "No Title"
 msgstr ""
 
-#: inc/WidgetImporter.php:353
+#: inc/WidgetImporter.php:358
 msgid "No results for widget import!"
 msgstr ""
 
@@ -608,6 +641,7 @@ msgstr ""
 
 #. translators: %s - the name of the selected demo import.
 #: inc/WPCLICommands.php:140
+#, php-format
 msgid "Selected predefined demo import: %s"
 msgstr ""
 
@@ -681,6 +715,7 @@ msgstr ""
 
 #. translators: %s - the name of the executing action.
 #: inc/WPCLICommands.php:286
+#, php-format
 msgid "Executing action: %s ..."
 msgstr ""
 
@@ -701,8 +736,15 @@ msgstr ""
 msgid "Importing WPForms"
 msgstr ""
 
+#. translators: %1$s - meta key, %2$s - object type (post, term or comment)
+#: inc/WXRImporter.php:152
+#, php-format
+msgid "Skipped the \"%1$s\" %2$s meta, because it is not allowed in an import file."
+msgstr ""
+
 #. translators: %1$s - the PHP version, %2$s and %3$s - strong HTML tags, %4$s - br HTMl tag.
 #: one-click-demo-import.php:60
+#, php-format
 msgid "The %2$sOne Click Demo Import%3$s plugin requires %2$sPHP 7.4+%3$s to run properly. Please contact your hosting company and ask them to update the PHP version of your site to at least PHP 7.4%4$s Your current version of PHP: %2$s%1$s%3$s"
 msgstr ""
 
@@ -769,6 +811,7 @@ msgid "Lock icon"
 msgstr ""
 
 #: views/import.php:85
+#, php-format
 msgid "The plugins with %1$s are recommended by One Click Demo Import plugin to help you grow your website. They are not required for the %2$s theme to work."
 msgstr ""
 
@@ -803,6 +846,7 @@ msgstr ""
 
 #. translators: %1$s - the opening div and paragraph HTML tags, %2$s and %3$s - strong HTML tags, %4$s - the closing div and paragraph HTML tags.
 #: views/plugin-page.php:32
+#, php-format
 msgid "%1$sWarning: your server is using %2$sPHP safe mode%3$s. This means that you might experience server timeout errors.%4$s"
 msgstr ""
 

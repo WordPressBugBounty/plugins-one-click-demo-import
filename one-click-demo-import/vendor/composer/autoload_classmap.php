@@ -18,6 +18,7 @@ return array(
     'OCDI\\Downloader' => $baseDir . '/inc/Downloader.php',
     'OCDI\\Helpers' => $baseDir . '/inc/Helpers.php',
     'OCDI\\ImportActions' => $baseDir . '/inc/ImportActions.php',
+    'OCDI\\ImportGuard' => $baseDir . '/inc/ImportGuard.php',
     'OCDI\\Importer' => $baseDir . '/inc/Importer.php',
     'OCDI\\Logger' => $baseDir . '/inc/Logger.php',
     'OCDI\\OneClickDemoImport' => $baseDir . '/inc/OneClickDemoImport.php',

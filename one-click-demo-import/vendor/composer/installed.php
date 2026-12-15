@@ -3,7 +3,7 @@
         'name' => 'awesomemotive/one-click-demo-import',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => 'b56082bb0f01eb023daca37b37cad1f84f689ef7',
+        'reference' => '1fc60fceb51c85205dbd58ef66a2e319dfd485e4',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'awesomemotive/one-click-demo-import' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => 'b56082bb0f01eb023daca37b37cad1f84f689ef7',
+            'reference' => '1fc60fceb51c85205dbd58ef66a2e319dfd485e4',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

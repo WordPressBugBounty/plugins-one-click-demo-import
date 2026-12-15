@@ -41,6 +41,7 @@ class ComposerStaticInit4b1f58a56fbbaf4e9b8758a48d6ee77f
         'OCDI\\Downloader' => __DIR__ . '/../..' . '/inc/Downloader.php',
         'OCDI\\Helpers' => __DIR__ . '/../..' . '/inc/Helpers.php',
         'OCDI\\ImportActions' => __DIR__ . '/../..' . '/inc/ImportActions.php',
+        'OCDI\\ImportGuard' => __DIR__ . '/../..' . '/inc/ImportGuard.php',
         'OCDI\\Importer' => __DIR__ . '/../..' . '/inc/Importer.php',
         'OCDI\\Logger' => __DIR__ . '/../..' . '/inc/Logger.php',
         'OCDI\\OneClickDemoImport' => __DIR__ . '/../..' . '/inc/OneClickDemoImport.php',
